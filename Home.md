@@ -1,9 +1,9 @@
 How to use our SDK:
-
+Your player must inherit the iPlayer interface.
+To work well you will need to implement at least the method actualSeconds() in your player class
+ 
 ```javascript
-// your player must inherit the iPlayer interface
-// to work well you will need to implement at least the method actualSeconds() in your player class
-var myPlayer = getYourPlayerObject(); 
+var myPlayer = getYourPlayerObject();
 
 myAdTest = new telllSDK.Telll();
 
