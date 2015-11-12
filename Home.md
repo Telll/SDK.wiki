@@ -9,7 +9,7 @@ var myPlayer = getYourPlayerObject();
 
 myAdTest = new telllSDK.Telll();
 
-// We may do it for a simplest aproach
+// We may do it on the simplest aproach
 myAdTest.start(myPlayer);
 
 // or to have more control
