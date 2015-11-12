@@ -1,10 +1,14 @@
 How to use our SDK:
 
 ```javascript
-var myPlayer = getYourPlayerObject();
-myAdTest = new telllSDK.Telll(myPlayer);
+// your player must inherit the iPlayer interface
+// to work well you will need to implement at least the method actualSeconds() in your player class
+var myPlayer = getYourPlayerObject(); 
+
+myAdTest = new telllSDK.Telll();
+
 // We may do it for a simplest aproach
-myAdTest.start();
+myAdTest.start(myPlayer);
 
 // or to have more control
 myAdTest.login(null, function(){
@@ -43,7 +47,7 @@ myAdTest.login(null, function(){
     });
     $('<input type="button" value="Tag Player">')
         .appendTo('body').on('click', function(){
-            myAdTest.showTagPlayer()
+            myAdTest.showTagPlayer(myPlayer)
     });
 });
 
