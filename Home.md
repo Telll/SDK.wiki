@@ -1,6 +1,8 @@
 How to use our SDK:
+
 Your player must inherit the iPlayer interface.
-To work well you will need to implement at least the method actualSeconds() in your player class
+
+To work well you will need to implement at least the method actualSeconds() in your player class.
  
 ```javascript
 var myPlayer = getYourPlayerObject();
