@@ -11,7 +11,7 @@ myAdTest = new telllSDK.Telll();
 // We may do it on the simplest aproach
 myAdTest.start(myPlayer);
 
-// or to have more control
+// or to have more control creating widgets calling buttons 
 myAdTest.login(null, function(){
     // create buttons
     $('<input type="button" value="Dashboard">')
@@ -24,7 +24,10 @@ myAdTest.login(null, function(){
     });
     $('<input type="button" value="Movies List">')
         .appendTo('body').on('click', function(){
-            myAdTest.listMovies()
+            myAdTest.showMoviesList(function(m){
+                console.log("Movie selected: "+m.getTitle());
+                console.log(m);
+            });
     });
     $('<input type="button" value="Photolinks List">')
         .appendTo('body').on('click', function(){
