@@ -1,10 +1,3 @@
-# Web endpoints
-* * tws
-* * sdk
-* * webapp
-* * photolink
-* * movie 
-* * www
 
 # Player Widgets
 * * Movies List
@@ -31,3 +24,26 @@ Mock
 Projekktor
 Youtube
 Vimeo
+
+# Web endpoints
+
+## tws
+
+> > > > > > http://tws.telll.me
+
+> > > > > > ws://tws.telll.me
+
+The telll web server. 
+
+It serves the telll api and perform real time communication and processing jobs.
+
+### protocols: REST and Websockets
+
+* sdk
+
+The telll SDK CDN. Serves the javascript libraries and app add ons
+
+* webapp
+* * photolink
+* * movie 
+* * www
