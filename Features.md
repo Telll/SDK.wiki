@@ -1,11 +1,29 @@
 
 # Player Widgets
-* * Movies List
-* * Movie Page
-* * Photolinks list
-* * Clickbox
-* * Tag Player
-* * Telll Button
+
+_**Movies List**_
+
+Presents a list of movies available. Thumbs with image, title and description. Clicking on thumb will open the Movie Page.
+
+***
+
+
+_**Movie Page**_
+
+Presents details about the movie.
+
+* **Add ons:** IMDb data, Facebook app, highlights
+
+***
+
+
+_**Photolinks list**_
+
+_**Clickbox**_
+
+_**Tag Player**_
+
+_**Telll Button**_
 
 # Dashboard widgets
 * * Personal iformation
